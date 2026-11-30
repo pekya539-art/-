@@ -485,9 +485,9 @@
       "seats": 0
     },
     "鮫洲試験場|2026-11-30|pm": {
-      "notified": false,
-      "seats": 0
+      "notified": true,
+      "seats": 1
     }
   },
-  "updated_at": "2026-11-30T16:40:57.565098+09:00"
+  "updated_at": "2026-11-30T16:42:40.971911+09:00"
 }
