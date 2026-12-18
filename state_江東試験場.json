@@ -522,7 +522,7 @@
     },
     "江東試験場|2026-12-22|am": {
       "notified": true,
-      "seats": 8
+      "seats": 7
     },
     "江東試験場|2026-12-22|pm": {
       "notified": true,
@@ -538,19 +538,19 @@
     },
     "江東試験場|2026-12-24|am": {
       "notified": true,
-      "seats": 15
+      "seats": 14
     },
     "江東試験場|2026-12-24|pm": {
       "notified": true,
-      "seats": 17
+      "seats": 15
     },
     "江東試験場|2026-12-25|am": {
       "notified": true,
-      "seats": 14
+      "seats": 12
     },
     "江東試験場|2026-12-25|pm": {
       "notified": true,
-      "seats": 16
+      "seats": 15
     },
     "江東試験場|2026-12-28|am": {
       "notified": false,
@@ -561,5 +561,5 @@
       "seats": 0
     }
   },
-  "updated_at": "2026-12-18T16:28:46.659823+09:00"
+  "updated_at": "2026-12-18T16:32:57.290922+09:00"
 }
