@@ -529,12 +529,12 @@
       "seats": 0
     },
     "鮫洲試験場|2026-12-22|am": {
-      "notified": true,
-      "seats": 2
+      "notified": false,
+      "seats": 0
     },
     "鮫洲試験場|2026-12-22|pm": {
-      "notified": true,
-      "seats": 3
+      "notified": false,
+      "seats": 0
     },
     "鮫洲試験場|2026-12-23|am": {
       "notified": true,
@@ -554,12 +554,12 @@
     },
     "鮫洲試験場|2026-12-25|am": {
       "notified": true,
-      "seats": 14
+      "seats": 12
     },
     "鮫洲試験場|2026-12-25|pm": {
       "notified": true,
       "seats": 10
     }
   },
-  "updated_at": "2026-12-18T20:10:51.871000+09:00"
+  "updated_at": "2026-12-18T20:12:48.152515+09:00"
 }
