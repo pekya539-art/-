@@ -553,8 +553,8 @@
       "seats": 1
     },
     "江東試験場|2026-12-25|am": {
-      "notified": false,
-      "seats": 0
+      "notified": true,
+      "seats": 1
     },
     "江東試験場|2026-12-25|pm": {
       "notified": false,
@@ -569,5 +569,5 @@
       "seats": 0
     }
   },
-  "updated_at": "2026-12-24T18:18:46.467132+09:00"
+  "updated_at": "2026-12-24T18:20:59.918372+09:00"
 }
