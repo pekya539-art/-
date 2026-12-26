@@ -581,9 +581,9 @@
       "seats": 0
     },
     "府中試験場|2026-12-28|pm": {
-      "notified": true,
-      "seats": 1
+      "notified": false,
+      "seats": 0
     }
   },
-  "updated_at": "2026-12-27T04:48:48.039424+09:00"
+  "updated_at": "2026-12-27T04:50:56.299127+09:00"
 }
