@@ -585,8 +585,8 @@
       "seats": 0
     },
     "府中試験場|2027-01-04|am": {
-      "notified": true,
-      "seats": 1
+      "notified": false,
+      "seats": 0
     },
     "府中試験場|2027-01-04|pm": {
       "notified": false,
@@ -601,5 +601,5 @@
       "seats": 0
     }
   },
-  "updated_at": "2027-01-01T16:38:41.868293+09:00"
+  "updated_at": "2027-01-01T16:42:38.841922+09:00"
 }
